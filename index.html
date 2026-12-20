@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101528" />
+  <title>Flappy Mass — Telugu Edition</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><p class="eyebrow">TELUGU ARCADE</p><h1>FLAPPY <em>MASS</em></h1></div></div>
+      <button id="soundToggle" class="sound-toggle" aria-label="Toggle sound">♫ <span>ON</span></button>
+    </header>
+
+    <section class="game-card" aria-label="Flappy Mass game">
+      <div class="game-heading"><span class="live-dot"></span><span id="statusText">READY TO FLY?</span><span class="game-tag">TAP TO PLAY</span></div>
+      <div class="stage-wrap">
+        <canvas id="game" width="420" height="700" aria-label="Flappy Mass. Tap or press space to fly through the image obstacles."></canvas>
+        <div class="hud"><div class="score-box"><small>SCORE</small><strong id="score">0</strong></div><div class="best-box"><small>BEST</small><strong id="best">0</strong></div></div>
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel" id="overlayPanel">
+            <div class="thumb-wrap"><img src="/assets/restart-thumbnail.webp" alt="Restart thumbnail" /></div>
+            <p class="eyebrow" id="overlayEyebrow">READY, HERO?</p>
+            <h2 id="overlayTitle">TAKE<br><span>FLIGHT!</span></h2>
+            <p class="overlay-copy" id="overlayCopy">Tap anywhere and keep flying. Don't hit the obstacles!</p>
+            <button id="playBtn" class="play-btn">LET'S FLY <span>➜</span></button>
+            <p class="hint">TAP / CLICK / SPACE</p>
+          </div>
+        </div>
+      </div>
+      <footer class="game-footer"><span>✦ KEEP THE MASS GOING ✦</span><span>MADE FOR THE BRAVE</span></footer>
+    </section>
+    <p class="help">Tap the screen to flap. Pass between the picture walls to score points.</p>
+  </main>
+  <audio id="flapAudio" src="/assets/flap-tap.mp3" preload="auto"></audio>
+  <audio id="overAudio" src="/assets/game-over.mp3" preload="auto"></audio>
+  <script src="/game.js"></script>
+</body>
+</html>
